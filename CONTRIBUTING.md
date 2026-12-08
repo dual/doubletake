@@ -34,7 +34,7 @@ We love your input! We want to make contributing to doubletake as easy and trans
 
 ### Prerequisites
 
-- Python 3.9+ (we officially support 3.9, 3.10, 3.11)
+- Python 3.9+ (we officially support 3.9 through 3.14; development and CI use 3.14)
 - pipenv (for dependency management)
 - Git
 

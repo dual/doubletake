@@ -465,7 +465,7 @@ We welcome contributions! Please see our [contributing guidelines](CONTRIBUTING.
 
 ```bash
 # Development setup
-git clone https://github.com/paulcruse3/doubletake.git
+git clone https://github.com/dual/doubletake.git
 cd doubletake
 pipenv install --dev
 pipenv run test
@@ -477,9 +477,9 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## 🔗 Links
 
-- [Documentation](https://github.com/paulcruse3/doubletake/wiki) (coming soon)
-- [Issues](https://github.com/paulcruse3/doubletake/issues)
-- [Changelog](CHANGELOG.md)
+- [Documentation](https://github.com/dual/doubletake/wiki) (coming soon)
+- [Issues](https://github.com/dual/doubletake/issues)
+- [Changelog](https://github.com/dual/doubletake/releases)
 - [Security Policy](SECURITY.md)
 
 ---

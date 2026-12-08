@@ -4,19 +4,18 @@ verify_ssl = true
 name = "pypi"
 
 [requires]
-python_version = "3.9"
+python_version = "3.14"
 
 [pipenv]
 allow_prereleases = true
 
 [packages]
 faker = "*"
-msgspec = "*"
 typing_extensions = "*"
+msgspec = "*"
 
 [dev-packages]
 autopep8 = "*"
-mypy = "*"
 lxml = "*"
 pylint = "*"
 pylint-report = "*"
@@ -24,6 +23,8 @@ pylint-json2html = "*"
 pytest = "*"
 pytest-html = "*"
 pytest-cov = "*"
+mypy = "*"
+faker = "*"
 
 [scripts]
 qt = "python -m unittest tests.unit.test_init.TestDoubleTake.test_mask_data_with_allowed_user_emails_with_faker"

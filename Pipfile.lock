@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "0bccef2f0be1df602bdea5ee52a3d25a8724db6ae9a0a6078aef90ad3f2865ca"
+            "sha256": "c50796eb65e98f0ac442e66c218eebfbe872a86de6e29a761781571316b40aaa"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -1094,11 +1094,11 @@
         },
         "platformdirs": {
             "hashes": [
-                "sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d",
-                "sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"
+                "sha256:07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207",
+                "sha256:4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"
             ],
             "markers": "python_version >= '3.11'",
-            "version": "==4.14.9"
+            "version": "==4.14.10"
         },
         "pluggy": {
             "hashes": [
@@ -1126,12 +1126,12 @@
         },
         "pylint": {
             "hashes": [
-                "sha256:2a1c9d9776af887ffcdbb877e9744c0b83d6ebf72c66adb2065d52b75f6d33c4",
-                "sha256:8b8386e64dde28471d13c19f68eb8d3947b98f27043fe4979dc4293c2da52b81"
+                "sha256:6549f5534b6236aaa0848657a049b1a87cf95613f2bc7927aeb8301f744307d2",
+                "sha256:a27a8965acb8192949c409a144dec02b59d33c274f9637be8aa0f01bc8a6aed5"
             ],
             "index": "pypi",
             "markers": "python_full_version >= '3.11.0'",
-            "version": "==4.2.0b0"
+            "version": "==4.2.0"
         },
         "pylint-json2html": {
             "hashes": [
